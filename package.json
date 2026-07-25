@@ -1,0 +1,9 @@
+{
+  "name": "idiom-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Elementary Grade 6 Korean Idiom Quiz Application",
+  "scripts": {
+    "start": "node local-server.js"
+  }
+}
