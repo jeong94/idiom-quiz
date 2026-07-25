@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="초등학교 6학년 국어 교과서 관용표현(관용구 및 속담)을 4지선다 퀴즈로 풀고 100점 만점 점수와 오답 노트를 확인하는 학습 웹 서비스">
+  <title>초등 6학년 관용표현 퀴즈 왕! 👑</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app-container" id="app-root">
+
+    <!-- 1. 시작 화면 (Start Screen) -->
+    <section id="start-screen" class="screen active">
+      <div class="start-content">
+        <span class="badge">Elementary Grade 6 • Korean Quiz</span>
+        <div class="title-icon">🦆✨</div>
+        <h1 class="main-title">반짝반짝 관용표현<br><span>퀴즈 왕 도전하기</span></h1>
+        <p class="description">우리말 관용표현의 뜻을 얼마나 알고 있나요?<br>5개의 문제를 풀고 100점 만점에 도전해보세요!</p>
+
+        <div class="quiz-info-cards">
+          <div class="info-card">
+            <div class="icon">📝</div>
+            <div class="label">총 문제</div>
+            <div class="val">5문항</div>
+          </div>
+          <div class="info-card">
+            <div class="icon">💯</div>
+            <div class="label">만점</div>
+            <div class="val">100점</div>
+          </div>
+          <div class="info-card">
+            <div class="icon">💡</div>
+            <div class="label">피드백</div>
+            <div class="val">오답노트</div>
+          </div>
+        </div>
+
+        <button id="start-btn" class="btn-primary" type="button">
+          퀴즈 시작하기 🚀
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. 퀴즈 풀이 화면 (Quiz Screen) -->
+    <section id="quiz-screen" class="screen">
+      <!-- 헤더 & 진행 바 -->
+      <header class="quiz-header">
+        <div class="quiz-progress-info">
+          <span id="progress-indicator" class="progress-text">문제 1 / 5</span>
+          <span class="score-hint">문제당 20점</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="progress-bar-fill" class="progress-bar-fill"></div>
+        </div>
+      </header>
+
+      <!-- 문제 영역 -->
+      <article class="question-box">
+        <div id="question-num" class="question-num">Q1.</div>
+        <h2 id="question-text" class="question-text">
+          문장이 들어갈 위치입니다.
+        </h2>
+      </article>
+
+      <!-- 4지선다 보기 영역 -->
+      <div id="options-container" class="options-container">
+        <!-- JS에서 동적 생성 -->
+      </div>
+
+      <!-- 내비게이션 버튼 -->
+      <footer class="quiz-nav-btns">
+        <button id="prev-btn" class="btn-secondary" type="button" disabled>
+          ◀ 이전
+        </button>
+        <button id="next-btn" class="btn-primary flex-1" type="button" disabled>
+          다음 문제 ▶
+        </button>
+      </footer>
+    </section>
+
+    <!-- 3. 결과 & 오답 확인 화면 (Result Screen) -->
+    <section id="result-screen" class="screen">
+      <div class="result-header">
+        <div class="score-badge-card">
+          <div id="result-emoji" class="result-emoji">🎉</div>
+          <p class="result-subtitle">QUIZ COMPLETE</p>
+          <div class="score-display">
+            <span id="final-score">100</span><span class="score-unit">점</span>
+          </div>
+          <p id="result-msg" class="result-msg">완벽해요! 관용표현 박사님이시네요!</p>
+        </div>
+      </div>
+
+      <!-- 오답 노트 / 풀이 영역 -->
+      <section class="review-section">
+        <h3 class="review-title">📌 문제 결과 & 오답 노트</h3>
+        <div id="review-container">
+          <!-- JS에서 결과 및 정답/오답 카드 동적 출력 -->
+        </div>
+      </section>
+
+      <!-- 다시 풀기 버튼 -->
+      <button id="restart-btn" class="btn-primary" type="button">
+        🔄 다시 도전하기
+      </button>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
